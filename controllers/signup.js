@@ -5,7 +5,11 @@ import values from "../validations.js"
 
 export const signup = async (req, res) => {
     try{
+<<<<<<< HEAD
        const { firstName, lastName, email, password } = req.body; 
+=======
+       const { firstName, lastName, email, password } = req.body;
+>>>>>>> d4b6808 (initial setup)
 
         const validateInput = values.safeParse(req.body);
         
