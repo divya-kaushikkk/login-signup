@@ -15,13 +15,6 @@ app.use(cookieParser());
 
 app.use("/api/auth",AuthRouter);
 
-// app.get("/show-data", async (req, res) => {
-//     const showUser = await users.findAll();
-//     if(!showUser){
-//         return res.status(404).json({success: false, message: "User not found"});
-//     }
-//     return res.status(200).json({success: true, message: showUser});
-// });
 
 app.listen(8080, () => {
     console.log("Server is listening...");
